@@ -25,15 +25,15 @@ A fully functional mobile application with two screens: a primary â€œFlashcardâ€
 
 ## PSUEDOCODE
 
-START PROGRAM
-    Load array: lebanonLocations
-    Set integer: currentIndex = 0
-    Render MainScreen(lebanonLocations[currentIndex])
-    LISTEN for UserTap on MainScreen:
-        CALL function openDetailScreen()
-    FUNCTION openDetailScreen():
-        // Pause execution and push new route
-        WAIT FOR Navigator to push DetailScreen(lebanonLocations[currentIndex])
+    START PROGRAM
+        Load array: lebanonLocations
+        Set integer: currentIndex = 0
+        Render MainScreen(lebanonLocations[currentIndex])
+        LISTEN for UserTap on MainScreen:
+            CALL function openDetailScreen()
+        FUNCTION openDetailScreen():
+            // Pause execution and push new route
+            WAIT FOR Navigator to push DetailScreen(lebanonLocations[currentIndex])
         
         SET string: returnFlag = result from DetailScreen
         IF returnFlag == "next" THEN
