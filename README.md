@@ -52,27 +52,27 @@ Programming Language: *DART*
 
 NAVIGATION LOGIC:_
 
-void _flipCard() async {
-    // Await pauses the function until the user leaves the detail screen
-    final result = await Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => LocationDetailScreen(
-          title: lebanonLocations[currentIndex]['title']!,
-          subtitle: lebanonLocations[currentIndex]['subtitle']!,
-          description: lebanonLocations[currentIndex]['description']!,
-        ),
-      ),
-    );
+    void _flipCard() async {
+        // Await pauses the function until the user leaves the detail screen
+        final result = await Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => LocationDetailScreen(
+              title: lebanonLocations[currentIndex]['title']!,
+              subtitle: lebanonLocations[currentIndex]['subtitle']!,
+              description: lebanonLocations[currentIndex]['description']!,
+            ),
+          ),
+        );
 
     // If the flag 'next' is returned, update the index and refresh the UI
-    if (result == 'next') {
-      setState(() {
-        // Modulo ensures safe looping through all items in the array
-        currentIndex = (currentIndex + 1) % lebanonLocations.length; 
-      });
-    }
-  }
+        if (result == 'next') {
+          setState(() {
+            // Modulo ensures safe looping through all items in the array
+            currentIndex = (currentIndex + 1) % lebanonLocations.length; 
+          });
+        }
+      }
 
 ## 4. HOW TO RUN 
 -- Ensure having flutter sdk and any mobile emulator running
